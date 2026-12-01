@@ -1,30 +1,31 @@
 # ChronoGeom
 
-**ChronoGeom: Distilling Task-Conditioned Temporal Priors into Minimal Forecasters**
+**ChronoGeom: Distilling Temporal Transformation Laws from Language Models into Minimal Forecasters**
 
-KDD 2027 · Under review
+**In preparation for ICML 2027; not yet submitted.**
 
 [Project page](https://joss0623.github.io/projects/chronogeom/) · [Research homepage](https://joss0623.github.io/)
 
-[Paper](paper/manuscript.pdf)
+[Working manuscript](paper/manuscript.pdf)
 
 ## Overview
 
-Study the transfer of task-conditioned temporal priors from language models into compact forecasting receivers, separating temporal assignment from receiver learning.
+Distill task-conditioned calendar maps together with their numerical readers into compact forecasters, using consensus shape targets and horizon centering to preserve the numerical base’s forecast level without LLM calls at inference.
 
 ## Model overview
 
 ![ChronoGeom model overview](assets/model.png)
 
-The numerical base and common reader are frozen; only 48 temporal input coefficients are adapted. The LLM supplies cached priors offline and is not called at forecasting inference.
+The current working manuscript transfers a calendar map together with the numerical reader that interprets it. Coordinate alignment preserves the temporal frame, reader transfer preserves its initial interpretation, and peer-consensus shape distillation adapts the output. Horizon centering preserves the frozen numerical base’s forecast level. No LLM is called at deployment.
 
-[Original manuscript diagram](assets/model-original.png)
+[Earlier model diagram](assets/model-original.png)
 
 ## Research focus
 
-- Temporal priors
-- Knowledge transfer
-- Lightweight forecasting
+- Temporal transformation laws
+- Map–reader interface distillation
+- Consensus shape transfer
+- Lightweight forecasting without inference-time LLM calls
 
 ## Implementation
 

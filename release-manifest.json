@@ -555,5 +555,9 @@
     "code/exp/exp_chronogeom_distill.py": "0ef937daa0176470156c2c126289fc11a7c35fc79aee0750ecd554b68cc044f7",
     "code/exp/exp_chronogeom_temporal_shape_kd12.py": "29260a1300be63e73fb0d392f491601508a5dd3953573af80b437e42282b9524"
   },
-  "python_syntax_failures": []
+  "python_syntax_failures": [],
+  "paper_title": "ChronoGeom: Distilling Temporal Transformation Laws from Language Models into Minimal Forecasters",
+  "submission_status": "Not submitted; preparing for ICML 2027",
+  "release_updated": "2026-12-01",
+  "manuscript_sha256": "b57c289c36512db969380abe07b6628c0105ef3b2d17b6fffe83c4bc9928fa28"
 }
